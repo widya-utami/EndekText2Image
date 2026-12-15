@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.key
+*.pem
+*.pt
+*.bin
+*.ckpt
+*.safetensors
+*.log
+.DS_Store

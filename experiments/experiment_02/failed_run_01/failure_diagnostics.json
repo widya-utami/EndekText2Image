@@ -1,0 +1,13 @@
+{
+    "experiment": "Experiment 2",
+    "status": "FAILED_NUMERICAL_INSTABILITY",
+    "total_steps": 400,
+    "finite_loss_steps": 1,
+    "invalid_loss_steps": 399,
+    "first_invalid_step": 2,
+    "trainable_parameter_tensors": 256,
+    "nonfinite_parameter_tensors": 256,
+    "learning_rate": 5e-05,
+    "precision": "FP16",
+    "gradient_scaler_used": false
+}

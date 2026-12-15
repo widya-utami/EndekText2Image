@@ -1,0 +1,4 @@
+model,motif_structure,pattern_consistency,color_harmony,endek_visual_characteristics,average_score,assessment_method,expert_validation
+Baseline SD 1.5,4.0,4.0,4.1,3.5,3.9,AI-assisted preliminary visual assessment,Not yet conducted
+LoRA Experiment 1,3.2,3.3,3.8,3.0,3.33,AI-assisted preliminary visual assessment,Not yet conducted
+LoRA Retry 01,3.9,3.9,4.0,3.6,3.85,AI-assisted preliminary visual assessment,Not yet conducted
